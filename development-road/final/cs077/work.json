@@ -137,7 +137,7 @@
     },
     "dailyDraft": {
       "meeting": "CS077-2026-12-02",
-      "worked": "I",
+      "worked": "I'm still waiting on the artists work. I just got assigned to work on the itch.io page",
       "next": "I will try to improve the itch.io page",
       "blocker": "",
       "evidence": ""
@@ -448,6 +448,34 @@
         "tasks": [
           {
             "title": "PR Media materials",
+            "due": "2026-12-18T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "revision": 1,
+        "worked": "I'm still waiting on the artists work. I just got assigned to work on the itch.io page",
+        "next": "I will try to improve the itch.io page",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "PR Media materials",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Itch.io page",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Public Release",
             "due": "2026-12-18T23:59",
             "done": false,
             "result": ""
