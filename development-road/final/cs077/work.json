@@ -137,8 +137,8 @@
     },
     "dailyDraft": {
       "meeting": "CS077-2026-12-09",
-      "worked": "",
-      "next": "",
+      "worked": "I have most of the art done. I will on everything else that's not finished",
+      "next": "Work on the last art needed",
       "blocker": "",
       "evidence": ""
     },
@@ -234,7 +234,7 @@
         "title": "World Story",
         "owner": "Vinh Khang Nguyen Pham",
         "due": "2026-11-18T23:59",
-        "done": true,
+        "done": false,
         "result": "Character Dialogs",
         "description": "Understanding of the world's story",
         "nodeId": "a8ea11a7-c709-4734-9c37-7f1644dc02ac",
@@ -487,6 +487,34 @@
         "revision": 1,
         "worked": "I'm still waiting on the artists work. I will continue to work on the itch.io page",
         "next": "Wait for the art and work on the itch.io page",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "PR Media materials",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Itch.io page",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Public Release",
+            "due": "2026-12-18T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "revision": 2,
+        "worked": "I have most of the art done. I will on everything else that's not finished",
+        "next": "Work on the last art needed",
         "blocker": "",
         "evidence": "",
         "tasks": [
