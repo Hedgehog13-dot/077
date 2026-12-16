@@ -130,30 +130,30 @@
     "evidence": {
       "core": {
         "result": "The whole the game works",
-        "test": "",
+        "test": "I open the game I",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project",
         "done": false
       },
       "quick-card": {
-        "result": "",
+        "result": "All of the art and the requirements are all done",
         "test": "",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R27_Illustrated_Player_Quick_Start",
         "done": false
       },
       "project-mark": {
-        "result": "",
+        "result": "All of the art and the requirements are all done",
         "test": "",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R26_Project_Logo_Or_Title_Treatment",
         "done": false
       },
       "ai-promo": {
-        "result": "",
+        "result": "All of the art and the requirements are all done",
         "test": "",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R25_AI-Assisted_Promotional_Illustration",
         "done": false
       },
       "tshirt": {
-        "result": "",
+        "result": "All of the art and the requirements are all done",
         "test": "",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R24_Project_T-Shirt_Design",
         "done": false
