@@ -130,7 +130,7 @@
     "evidence": {
       "core": {
         "result": "The whole the game works",
-        "test": "I open the game I",
+        "test": "Input I open the game \nI expected the game to be overall mediocre \nI observed the game to be a pretty fun competitive shooter thanks to the leaderboard mechanic I had a good time with it",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Project",
         "done": false
       },
@@ -142,19 +142,19 @@
       },
       "project-mark": {
         "result": "All of the art and the requirements are all done",
-        "test": "",
+        "test": "Input I told the AI a description of the idea I had for the title for the game\nI expected to revise it a few times\nI observe that my description was accurate enough I got what I wanted in one prompt",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R26_Project_Logo_Or_Title_Treatment",
         "done": false
       },
       "ai-promo": {
         "result": "All of the art and the requirements are all done",
-        "test": "",
+        "test": "Input I told the AI a description of the ideas For all the art needed for the game\nI expected to revise it a few times\nI observe that my description was accurate enough I got what I wanted in one prompt",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R25_AI-Assisted_Promotional_Illustration",
         "done": false
       },
       "tshirt": {
         "result": "All of the art and the requirements are all done",
-        "test": "",
+        "test": "Input I told the AI a description of the idea I had for the T-shirt\nI expected to revise it a few times\nI observe that my description was accurate enough I got what I wanted in one prompt",
         "link": "https://github.com/vnp3960/CS077-Gaterollers_Das-Finale/tree/main/Evidence/R24_Project_T-Shirt_Design",
         "done": false
       }
