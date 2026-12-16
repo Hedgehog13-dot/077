@@ -129,8 +129,8 @@
     },
     "evidence": {
       "core": {
-        "result": "The base game is working but it needs more polishing",
-        "test": "all the base game mechanics are working",
+        "result": "",
+        "test": "",
         "link": "",
         "done": false
       }
