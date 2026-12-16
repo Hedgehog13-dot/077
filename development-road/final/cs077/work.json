@@ -160,9 +160,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS077-2026-12-16",
+      "meeting": "CS077-2026-12-07",
       "worked": "All the art is done now I just have to do the last few things on the related requirements. I am almost done with the requirements",
-      "next": "I am almost done with the requirements",
+      "next": "Im done",
       "blocker": "",
       "evidence": ""
     },
@@ -623,6 +623,34 @@
         "revision": 1,
         "worked": "All the art is done now I just have to do the last few things on the related requirements. I am almost done with the requirements",
         "next": "I am almost done with the requirements",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "PR Media materials",
+            "due": "2026-12-09T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Itch.io page",
+            "due": "2026-12-14T23:59",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Public Release",
+            "due": "2026-12-18T23:59",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "revision": 1,
+        "worked": "All the art is done now I just have to do the last few things on the related requirements. I am almost done with the requirements",
+        "next": "Im done",
         "blocker": "",
         "evidence": "",
         "tasks": [
